@@ -1,0 +1,53 @@
+/* Reset básico e Scrollbar */
+body {
+    background-color: #0c0a09;
+    color: #e7e5e4;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1c1917;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #44403c;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #57534e;
+}
+
+/* Utilitários de Animação */
+.animate-fade-in {
+    animation: fadeIn 0.5s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Glass effect overrides */
+.glass-panel {
+    background: rgba(28, 25, 23, 0.95);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(68, 64, 60, 0.5);
+}
+
+/* Chart Container */
+.chart-container {
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
